@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - OAuth Activity Base</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="card dashboard-card">
+            <h2>Welcome, {{ username }}!</h2>
+            <p>You are logged in via local SQLite credentials.</p>
+            <div class="profile-info">
+                <p><strong>Account Type:</strong> Standard Local User</p>
+                <p><strong>Status:</strong> Authenticated</p>
+            </div>
+            <a href="{{ url_for('auth.logout') }}" class="btn btn-danger">Log Out</a>
+        </div>
+    </div>
+</body>
+</html>

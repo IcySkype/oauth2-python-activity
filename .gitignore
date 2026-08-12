@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# SQLite database
+*.db
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
